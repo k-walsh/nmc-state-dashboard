@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/nmc-state-dashboard/static/css/main.dcf8a742.css",
+    "main.js": "/nmc-state-dashboard/static/js/main.73656e81.js",
+    "index.html": "/nmc-state-dashboard/index.html",
+    "main.dcf8a742.css.map": "/nmc-state-dashboard/static/css/main.dcf8a742.css.map",
+    "main.73656e81.js.map": "/nmc-state-dashboard/static/js/main.73656e81.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dcf8a742.css",
+    "static/js/main.73656e81.js"
+  ]
+}
